@@ -154,7 +154,3 @@ The implementation uses signed angular differences with wraparound correction to
 - Encoder calibration utilities.
 - Wheel odometry integration.
 - Data logging and CSV export.
-
-## License
-
-MIT License.
